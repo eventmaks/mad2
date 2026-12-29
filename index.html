@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MADEMIN: диджей, MC и ведущий. Москва</title>
+    <meta name="description" content="MADEMIN: диджей, MC и ведущий в одном лице. Свадьбы, корпоративы, дни рождения, клубы и фестивали. Москва и область, выезд по договорённости.">
+    <!-- Превью ссылки в мессенджерах. Адрес должен быть полным -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="MADEMIN: диджей, MC и ведущий">
+    <meta property="og:description" content="Свадьбы, корпоративы, дни рождения, клубы и фестивали. Москва и область, выезд по договорённости.">
+    <meta property="og:url" content="https://eventmaks.github.io/mad2/">
+    <meta property="og:image" content="https://eventmaks.github.io/mad2/assets/share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#060507">
+    <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+    <link rel="apple-touch-icon" href="assets/icon-180.png">
+    <link rel="preload" as="font" type="font/woff2" href="assets/oranienbaum-cyrillic-400-normal.woff2" crossorigin>
+    <link rel="stylesheet" href="styles.css?v=1">
+    <script>document.documentElement.classList.add('js')</script>
+  </head>
+  <body>
+    <svg hidden>
+      <!-- Имя нарисовано линиями специально для этого сайта. Каждая буква отдельно, чтобы их можно было двигать -->
+      <symbol id="name" viewBox="0 0 698 100">
+        <g fill="none" stroke="currentColor" stroke-width="16" stroke-linejoin="round">
+          <path d="M8 100V30a22 22 0 0 1 44 0V100M52 30a22 22 0 0 1 44 0V100"/>
+          <path d="M122 100 161 13q4-6 8 0L208 100"/>
+          <path d="M226 8H271a42 42 0 0 1 0 84H234V36"/>
+          <path d="M336 8H407M336 50H399M336 92H407"/>
+          <path d="M437 100V30a22 22 0 0 1 44 0V100M481 30a22 22 0 0 1 44 0V100"/>
+          <path d="M562 0V100"/>
+          <path d="M600 100V38a30 30 0 0 1 30-30H660a30 30 0 0 1 30 30V100"/>
+        </g>
+      </symbol>
+      <symbol id="telegram" viewBox="0 0 24 24"><path fill="currentColor" d="M21.6 3.4 2.9 10.7c-1 .4-1 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.8.8s.6-.2.9-.4l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.7c.3-1.3-.5-1.8-1.1-1.5ZM8.2 13.4l9.9-6.2c.5-.3.9-.1.5.2l-8 7.3-.3 3.3-2.1-4.6Z"/></symbol>
+      <symbol id="whatsapp" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3.5 20.5 4.8 16A8.9 8.9 0 1 1 8 19.2Z"/><path fill="currentColor" d="M9.3 7.4c-.3-.6-.5-.6-.8-.6-.7 0-1.5.7-1.5 2 0 2.9 4 6.7 7 6.7 1.5 0 2.4-1 2.4-1.9 0-.3-.1-.4-.4-.5l-1.9-.9c-.3-.1-.5-.1-.7.2l-.7.9c-.2.2-.4.2-.6.1-1.1-.5-2.3-1.5-2.9-2.6-.1-.3-.1-.4.1-.6l.6-.7c.1-.2.1-.4 0-.6Z"/></symbol>
+      <symbol id="instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17" cy="7" r="1.2" fill="currentColor"/></symbol>
+      <symbol id="phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M5 3.500h3.500l1.8 4.5-2.3 1.600a12 12 0 0 0 6.4 6.400l1.6-2.3 4.5 1.800V19a1.8 1.8 0 0 1-2 1.800C10.7 20.2 3.8 13.3 3.2 5.500A1.8 1.8 0 0 1 5 3.500Z"/></symbol>
+    </svg>
+
+    <header>
+      <nav aria-label="Разделы">
+        <a href="#about">Обо мне</a>
+        <a href="#music">Музыка</a>
+        <a class="pill" href="#contacts">Позвать</a>
+      </nav>
+      <a class="mark" href="#home" aria-label="MADEMIN, в начало"><svg><use href="#name"/></svg></a>
+      <div class="social"></div>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menu"><span>Меню</span><i></i></button>
+    </header>
+    <div id="menu" inert>
+      <nav aria-label="Меню">
+        <a href="#about">Обо мне</a>
+        <a href="#music">Музыка</a>
+        <a href="#contacts">Позвать</a>
+      </nav>
+      <div class="social"></div>
+    </div>
+
+    <main>
+      <section id="home">
+        <div class="scene" data-photo="own">
+          <div class="slot"><picture>
+            <source media="(max-aspect-ratio: 1/1)" srcset="assets/stage-tall.webp">
+            <img class="media own" src="assets/stage-wide.webp" fetchpriority="high" alt="Сцена в синем дыму, прожекторы и силуэты зрителей">
+          </picture></div>
+          <canvas aria-hidden="true"></canvas>
+          <h1 aria-label="MADEMIN"></h1>
+          <div class="social"></div>
+          <div class="under">
+            <p>Диджей, MC и ведущий. Москва</p>
+            <a class="pill" href="#contacts">Позвать на событие</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="band">
+        <div class="words">
+          <h2>Обо мне</h2>
+          <p>Я MADEMIN: диджей, MC и ведущий в&nbsp;одном лице. На&nbsp;сцене больше 10&nbsp;лет. Играю Open Format: соединяю жанры, культуры и поколения, чтобы танцевали все.</p>
+          <p class="over">Играю</p>
+          <p class="genres">house&nbsp;· afro&nbsp;house&nbsp;· deep&nbsp;house&nbsp;· tech&nbsp;house&nbsp;· edm&nbsp;· hip&#8209;hop&nbsp;· r&amp;b&nbsp;· latino&nbsp;· reggaeton&nbsp;· восточная&nbsp;музыка&nbsp;· хиты&nbsp;разных&nbsp;десятилетий</p>
+          <button class="more" type="button" aria-expanded="false" aria-controls="story"><span>Подробнее</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M6 13l6 6 6-6"/></svg></i></button>
+        </div>
+        <div class="slot"><img class="media own" src="assets/about-mic.webp" loading="lazy" alt="MADEMIN с микрофоном за пультом, чёрно-белый портрет"></div>
+        <div id="story" inert>
+          <dl>
+            <div><dt>Чувствую танцпол</dt><dd>Раньше я профессионально танцевал, поэтому тонко слышу ритм и энергию зала.</dd></div>
+            <div><dt>Веду и завожу</dt><dd>Беру микрофон, общаюсь с&nbsp;гостями и вовлекаю их в&nbsp;шоу.</dd></div>
+            <div><dt>Меняю сет на&nbsp;ходу</dt><dd>Делаю свои ремиксы и мэшапы, импровизирую за&nbsp;пультом и подстраиваюсь под вашу публику.</dd></div>
+            <div><dt>Снимаю яркие моменты</dt><dd>Больше 7&nbsp;лет снимаю Reels и влоги, у них миллионы просмотров. Ваш вечер тоже может стать роликом.</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section id="numbers" class="band" aria-label="Коротко в цифрах">
+        <ul>
+          <li><b>10+</b> <span>лет на&nbsp;сцене</span></li>
+          <li><b>3</b> <span>роли</span></li>
+          <li><b>11</b> <span>стилей</span></li>
+          <li><b>7+</b> <span>лет в&nbsp;видео</span></li>
+        </ul>
+      </section>
+
+      <section id="music">
+        <div class="pin">
+          <canvas aria-hidden="true"></canvas>
+          <div class="band">
+            <h2>Музыка</h2>
+            <p>Выберите стиль, потом другой, и пульт сведёт их сам.</p>
+            <div class="desk"><img src="assets/pult/still.webp" loading="lazy" width="1600" height="840" alt="Диджейский контроллер с двумя дисками и светящимися пэдами"></div>
+            <div class="styles" role="group" aria-label="Стили музыки"></div>
+            <p class="note" aria-live="polite">Нажимайте на пэды, крутите диск рукой. Это короткие ритмы для примера, а не записи сетов.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="live">
+        <picture>
+          <source media="(max-width: 699px)" srcset="assets/hands-tall.webp" width="1100" height="1172">
+          <img src="assets/hands-wide.webp" loading="lazy" width="2200" height="1007" alt="MADEMIN за пультом поднимает руки, вокруг силуэты гостей в сиреневом свете">
+        </picture>
+        <i aria-hidden="true"></i>
+      </section>
+
+      <!-- Раздел «Видео» спрятан, пока нет роликов. Вернуть: убрать эти строки вокруг и добавить в оба меню
+           <a href="#video">Видео</a>
+      <section id="video" class="band">
+        <h2>Видео</h2>
+        <div class="films">
+          <div class="slot"><video class="media" src="assets/video.mp4" poster="assets/video.webp" controls playsinline preload="none"></video></div>
+        </div>
+      </section>
+      -->
+    </main>
+
+    <footer id="contacts" class="band">
+      <div class="social"></div>
+      <svg class="big" aria-hidden="true"><use href="#name"/></svg>
+    </footer>
+
+    <div class="player" inert>
+      <a href="#music" aria-label="Вернуться к пульту"><i></i><i></i><i></i><span></span></a>
+      <button type="button">Стоп</button>
+    </div>
+
+    <script src="content.js?v=1"></script>
+    <script src="hero.js?v=1"></script>
+    <script src="deck.js?v=1"></script>
+    <script src="pult.js?v=1"></script>
+    <script src="music.js?v=1"></script>
+    <script src="main.js?v=1"></script>
+  </body>
+</html>
