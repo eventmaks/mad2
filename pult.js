@@ -409,7 +409,7 @@ async function buildPult(canvas) {
   };
   const name = new Path2D(document.querySelector('#name g') ? [...document.querySelectorAll('#name path')].map(path => path.getAttribute('d')).join('') : '');
 
-  let desk = { x: 0, y: 0, width: 1, height: 1 }, size = { width: 1, height: 1 }, sharp = 2, look = 0, clock = 0, slide = 0, kick = 0;
+  let desk = { x: 0, y: 0, width: 1, height: 1 }, size = { width: 1, height: 1 }, sharp = 2, clock = 0, slide = 0, kick = 0;
 
   // desk: место на экране, куда должен встать пульт. Холст больше: на нём ещё волны
   const fit = (width, height, place) => {
@@ -418,8 +418,8 @@ async function buildPult(canvas) {
     renderer.setPixelRatio(Math.min(devicePixelRatio || 1, sharp));
     renderer.setSize(width, height, false);
     const half = Math.tan(camera.fov * Math.PI / 360);
-    const wide = phone.matches ? 6 : 17.2, tall = phone.matches ? 8.5 : 8.3;
-    const distance = Math.max(wide * height / place.width, tall * height / place.height) / (2 * half) + (phone.matches ? .4 : 2);
+    const wide = phone.matches ? 17 : 17.2, tall = 8.3;
+    const distance = Math.max(wide * height / place.width, tall * height / place.height) / (2 * half) + (phone.matches ? 1.2 : 2);
     camera.position.set(0, 0, distance);
     camera.aspect = width / height;
     camera.setViewOffset(width, height, width / 2 - (place.x + place.width / 2), height / 2 - (place.y + place.height / 2), width, height);
@@ -437,11 +437,8 @@ async function buildPult(canvas) {
     // Поза: целый пульт поднимается и поворачивается к зрителю
     const close = smooth(0, 1, open), still = calm ? 0 : 1;
     turntable.rotation.y = mix(-.5, 0, close) + now.sway.x * .07 * close * still;
-    rig.rotation.x = mix(.42, phone.matches ? 1.0 : .86, close) + now.sway.y * .05 * close * still;
+    rig.rotation.x = mix(.42, phone.matches ? .95 : .86, close) + now.sway.y * .05 * close * still;
     rig.position.y = mix(-1.1, 0, close) + (still * Math.sin(clock * .9) * .04) + kick * .035 * still;
-    const aim = phone.matches ? -X(PARTS.jogs[now.lead][0]) : 0;
-    look = calm ? aim : mix(look, aim, 1 - Math.exp(-dt * 5));
-    turntable.position.x = look * close;
     rig.scale.setScalar(mix(.84, 1, close));
 
     jogs.forEach((jog, side) => {

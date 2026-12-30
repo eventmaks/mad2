@@ -12,7 +12,6 @@
   const live = document.querySelector('#live');
   const hint = note.innerHTML;
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
-  const phone = matchMedia('(max-width: 699px)');
   const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
   const barLength = index => 240 / beats[index].tempo;
 
@@ -61,7 +60,6 @@
   }
 
   function press(index, side) {
-    if (phone.matches) return choose(index); // на телефоне виден один дек, камера сама переедет ко второму
     if (decks[side]?.loop && decks[side].index === index && !decks[side].braking) return brake(side);
     return start(index, side);
   }
