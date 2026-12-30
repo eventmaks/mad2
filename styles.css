@@ -174,7 +174,7 @@ dd { margin-top: 10px; color: var(--dim); }
 
 /* Фото за пультом: проступает из темноты под прокрутку, а под музыку свет в нём дышит (--level ставит music.js) */
 #live { position: relative; padding-block: clamp(24px, 5vw, 90px); overflow: hidden; }
-#live img { width: min(100%, 205svh); margin-inline: auto; }
+#live img { width: min(100%, 205svh); margin-inline: auto; -webkit-mask: radial-gradient(closest-side, #000 45%, #0000); mask: radial-gradient(closest-side, #000 45%, #0000); }
 #live i { position: absolute; inset: 0; background: radial-gradient(42% 46% at 50% 40%, #cda5da, #cda5da00); mix-blend-mode: overlay; opacity: calc(var(--level, 0) * .9); pointer-events: none; }
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
